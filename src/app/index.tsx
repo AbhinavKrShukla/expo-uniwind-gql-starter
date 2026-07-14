@@ -1,3 +1,4 @@
+import { Link } from "expo-router";
 import { Pressable, Text, View } from "react-native";
 
 export default function Home() {
@@ -8,6 +9,12 @@ export default function Home() {
       <Text className="mt-2 text-base text-slate-500">
         Uniwind + Expo Router tabs are set up.
       </Text>
+
+      <Link href="/mytab" asChild>
+        <Pressable className="mt-6 rounded-xl bg-blue-600 px-6 py-3 active:bg-blue-700">
+          <Text className="font-semibold text-white">Test Button</Text>
+        </Pressable>
+      </Link>
 
       <Pressable className="mt-6 rounded-xl bg-blue-600 px-6 py-3 active:bg-blue-700">
         <Text className="font-semibold text-white">Test Button</Text>
