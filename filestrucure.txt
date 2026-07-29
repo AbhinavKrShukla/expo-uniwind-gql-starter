@@ -1,0 +1,23 @@
+products 
+- search            done
+- search-results / list     done
+- details           done
+home
+- home page / landing page    done
+- categories        done
+cart
+- cart items
+- checkout
+accounts
+- dashboard
+- my order histroy
+- order history detail
+- order tracking
+legal
+- dashboard
+- privacy policy
+- ...
+info
+- payment success
+- payment failed 
+- ...

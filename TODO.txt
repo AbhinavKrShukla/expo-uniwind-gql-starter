@@ -1,0 +1,28 @@
+*** product page***
+1. add to cart button remove from product list page.
+2. remove border form product list page.
+3. search tab in tab bar.
+4. add search bar in product list page.
+
+5. routing fix.
+
+6. create login page.(continue with google button, no username and password, add logo )
+
+7. fix UI (remove user info~~, show active address~~, click address-> open component{CRUD}, improve search bar )
+
+
+product details page
+   title text small**
+   remove buy now**
+   select option me variant ka img dalna h**
+   product description match with website
+   simulate network failur remove**
+   product card replace 
+   product image border remove
+home page**
+   category fetch with api**
+   hero image**
+category page udation**
+profile page
+   UI re-design
+   legal page complete
